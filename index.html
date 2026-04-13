@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>ST. REGENT CONCIERGE | Elite Escort</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0b0b0b;
+            color: #e8e8e8;
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+
+        @keyframes waveText {
+            0% {
+                letter-spacing: 2px;
+                text-shadow: 0 0 0px #8b0000, 0 0 0px rgba(139,0,0,0);
+                transform: translateY(0px);
+            }
+            25% {
+                letter-spacing: 3.5px;
+                text-shadow: 0 0 1px #8b0000, 0 0 2px rgba(139,0,0,0.15);
+                transform: translateY(-0.5px);
+            }
+            50% {
+                letter-spacing: 5px;
+                text-shadow: 0 0 2px #8b0000, 0 0 3px rgba(139,0,0,0.25);
+                transform: translateY(0px);
+            }
+            75% {
+                letter-spacing: 3px;
+                text-shadow: 0 0 1px #8b0000, 0 0 2px rgba(139,0,0,0.15);
+                transform: translateY(0.5px);
+            }
+            100% {
+                letter-spacing: 2px;
+                text-shadow: 0 0 0px #8b0000, 0 0 0px rgba(139,0,0,0);
+                transform: translateY(0px);
+            }
+        }
+
+        @keyframes waveGlow {
+            0% {
+                text-shadow: 0 0 0px #8b0000, 0 0 0px rgba(139,0,0,0);
+            }
+            50% {
+                text-shadow: 0 0 1.5px #8b0000, 0 0 3px rgba(139,0,0,0.2);
+            }
+            100% {
+                text-shadow: 0 0 0px #8b0000, 0 0 0px rgba(139,0,0,0);
+            }
+        }
+
+        .logo {
+            font-size: 1rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: inline-block;
+            animation: waveText 3s ease-in-out infinite;
+            transform-origin: center;
+        }
+
+        .logo span {
+            color: #8b0000;
+            animation: waveGlow 3s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        .logo-sub {
+            font-size: 0.6rem;
+            color: #7a7a7a;
+            font-weight: 400;
+            letter-spacing: 1px;
+            margin-top: 4px;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            font-weight: 500;
+            letter-spacing: -0.02em;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            line-height: 1.2;
+            font-weight: 600;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.01em;
+        }
+
+        .section-subtitle {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #a0a0a0;
+            margin-bottom: 0.75rem;
+        }
+
+        .divider-light {
+            width: 50px;
+            height: 1px;
+            background-color: #3a3a3a;
+            margin: 1.2rem 0;
+        }
+
+        .divider-red {
+            width: 35px;
+            height: 2px;
+            background-color: #8b0000;
+            margin: 0.8rem 0 1.2rem 0;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #2a2a2a;
+            margin: 2rem 0;
+        }
+
+        .header {
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #2a2a2a;
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .header-ref {
+            font-size: 0.7rem;
+            color: #a0a0a0;
+            border-left: 1px solid #3a3a3a;
+            padding-left: 1rem;
+        }
+
+        .hero {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .hero-text p {
+            font-size: 0.95rem;
+            color: #c0c0c0;
+            margin: 1.2rem 0 1.5rem;
+            max-width: 100%;
+        }
+
+        .contact-card {
+            background-color: #111111;
+            border: 1px solid #2a2a2a;
+            padding: 1.5rem;
+            transition: all 0.4s ease;
+        }
+
+        .contact-card:hover {
+            border-color: #8b0000;
+            box-shadow: 0 0 6px rgba(139,0,0,0.15);
+        }
+
+        .contact-label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+
+        .telegram-handle {
+            font-size: 1.3rem;
+            font-family: monospace;
+            font-weight: 500;
+            background-color: #1a1a1a;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            letter-spacing: 1px;
+            border: 1px solid #3a3a3a;
+            margin: 0.5rem 0;
+            color: #e0e0e0;
+            word-break: break-all;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: transparent;
+            border: 1px solid #4a4a4a;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            transition: all 0.2s ease;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: #ffffff;
+            color: #0b0b0b;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #dddddd;
+        }
+
+        .btn-outline:hover {
+            border-color: #ffffff;
+            background-color: rgba(255,255,255,0.05);
+        }
+
+        .btn-red {
+            border-color: #8b0000;
+            color: #8b0000;
+        }
+
+        .btn-red:hover {
+            background-color: #8b0000;
+            border-color: #8b0000;
+            color: #ffffff;
+        }
+
+        .tariffs-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .tariff-card {
+            border: 1px solid #2a2a2a;
+            background-color: #0e0e0e;
+            transition: all 0.35s ease;
+            text-align: center;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .tariff-card:hover {
+            border-color: rgba(139, 0, 0, 0.5);
+            transform: translateY(-2px);
+            box-shadow: 0 0 8px rgba(139, 0, 0, 0.12), 0 0 12px rgba(139, 0, 0, 0.06);
+        }
+
+        .tariff-card:hover::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: transparent;
+            border-radius: 4px;
+            z-index: -1;
+            animation: subtlePulse 2s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes subtlePulse {
+            0% {
+                opacity: 0;
+                box-shadow: 0 0 0px rgba(139,0,0,0);
+            }
+            50% {
+                opacity: 0.3;
+                box-shadow: 0 0 3px rgba(139,0,0,0.08);
+            }
+            100% {
+                opacity: 0;
+                box-shadow: 0 0 0px rgba(139,0,0,0);
+            }
+        }
+
+        .tariff-card:hover .tariff-price {
+            text-shadow: 0 0 3px rgba(139, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .tariff-card:hover .tariff-name span {
+            text-shadow: 0 0 2px rgba(139, 0, 0, 0.1);
+            transition: text-shadow 0.3s ease;
+        }
+
+        .tariff-header {
+            padding: 1.2rem 1rem;
+            border-bottom: 1px solid #2a2a2a;
+            transition: border-color 0.3s ease;
+        }
+
+        .tariff-card:hover .tariff-header {
+            border-bottom-color: rgba(139, 0, 0, 0.3);
+        }
+
+        .tariff-name {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .tariff-name span {
+            color: #8b0000;
+            transition: all 0.3s ease;
+        }
+
+        .tariff-duration {
+            font-size: 0.7rem;
+            color: #888;
+            text-transform: uppercase;
+            margin-top: 0.4rem;
+        }
+
+        .tariff-body {
+            padding: 1.2rem;
+        }
+
+        .tariff-description {
+            font-size: 0.85rem;
+            color: #ddd;
+            margin-bottom: 1.2rem;
+            line-height: 1.4;
+        }
+
+        .tariff-price {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #8b0000;
+            margin: 0.8rem 0;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .telegram-section {
+            background-color: #0a0a0a;
+            border: 1px solid #2a2a2a;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            margin: 3rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .telegram-section:hover {
+            border-color: rgba(139, 0, 0, 0.3);
+            box-shadow: 0 0 6px rgba(139, 0, 0, 0.08);
+        }
+
+        .telegram-section p {
+            max-width: 100%;
+            margin: 0.8rem auto 1.2rem;
+            color: #aaa;
+            font-size: 0.85rem;
+        }
+
+        .inline-handle {
+            font-family: monospace;
+            font-size: 1.2rem;
+            background-color: #151515;
+            display: inline-block;
+            padding: 0.25rem 1.2rem;
+            border: 1px solid #3a3a3a;
+            margin: 0.4rem 0;
+            color: #e0e0e0;
+            transition: all 0.3s ease;
+            word-break: break-all;
+        }
+
+        .telegram-section:hover .inline-handle {
+            border-color: rgba(139, 0, 0, 0.3);
+        }
+
+        .inline-handle span {
+            color: #8b0000;
+        }
+
+        .footer {
+            border-top: 1px solid #2a2a2a;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+            font-size: 0.65rem;
+            color: #666;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .disclaimer {
+            font-size: 0.6rem;
+            color: #555;
+            text-align: center;
+            margin-top: 0.8rem;
+            letter-spacing: 0.5px;
+            padding-bottom: 1rem;
+        }
+
+        @media (min-width: 600px) {
+            .container {
+                padding: 0 30px;
+            }
+            
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .tariffs-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.8rem;
+            }
+            
+            .hero {
+                gap: 2.5rem;
+            }
+            
+            .logo {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (min-width: 900px) {
+            .container {
+                padding: 0 48px;
+            }
+            
+            h1 {
+                font-size: 3.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+                margin-bottom: 2rem;
+            }
+            
+            .hero {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                flex-direction: row;
+                gap: 4rem;
+                margin-bottom: 5rem;
+            }
+            
+            .hero-text p {
+                font-size: 1.1rem;
+                max-width: 90%;
+            }
+            
+            .tariffs-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2rem;
+                margin: 3rem 0;
+            }
+            
+            .tariff-name {
+                font-size: 1.75rem;
+            }
+            
+            .tariff-price {
+                font-size: 1.5rem;
+            }
+            
+            .logo {
+                font-size: 1.25rem;
+            }
+            
+            .logo-sub {
+                font-size: 0.7rem;
+            }
+            
+            .telegram-handle {
+                font-size: 1.6rem;
+                padding: 0.25rem 1.25rem;
+            }
+            
+            .inline-handle {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .container {
+                max-width: 1280px;
+            }
+        }
+
+        @media (hover: none) and (pointer: coarse) {
+            .tariff-card:active {
+                border-color: rgba(139, 0, 0, 0.5);
+                transform: scale(0.98);
+            }
+            
+            .btn:active {
+                opacity: 0.8;
+            }
+        }
+
+        @media (max-width: 800px) and (orientation: landscape) {
+            .hero {
+                margin-bottom: 2rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .tariffs-grid {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="logo">
+            ST. REGENT <span>CONCIERGE</span>
+            <div class="logo-sub">private members club</div>
+        </div>
+        <div class="header-ref">
+            international network · confidential
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero-text">
+            <div class="section-subtitle">elite companionship</div>
+            <h1>Privacy.<br>Dignity.<br>Access.</h1>
+            <div class="divider-red"></div>
+            <p>
+                Operating since 2018. Providing elite escort services for international clients
+                — top executives, diplomats, and private individuals. Absolute confidentiality.
+                No databases. No records.
+            </p>
+            <div>
+                <a href="https://t.me/MOrRtrt" target="_blank" class="btn btn-primary">CONTACT VIA SECURE CHANNEL</a>
+            </div>
+        </div>
+        <div class="contact-card">
+            <div class="contact-label">DIRECT CONTACT</div>
+            <div class="telegram-handle">@MOrRtrt</div>
+            <div style="font-size: 0.7rem; color: #888; margin: 0.5rem 0;">
+                Telegram / Signal.<br>Calls not accepted without prior agreement.
+            </div>
+            <a href="https://t.me/MOrRtrt" target="_blank" class="btn btn-red" style="width: 100%; text-align: center; display: block;">MESSAGE ON TELEGRAM →</a>
+        </div>
+    </div>
+
+    <div style="margin: 2.5rem 0;">
+        <div class="section-subtitle">price list</div>
+        <h2>Rates</h2>
+        <div class="divider-red"></div>
+    </div>
+
+    <div class="tariffs-grid">
+        <div class="tariff-card">
+            <div class="tariff-header">
+                <div class="tariff-name"><span>QUICK</span></div>
+                <div class="tariff-duration">30 minutes</div>
+            </div>
+            <div class="tariff-body">
+                <div class="tariff-description">
+                    Lips, tongue, depth.<br>Hands perform magic.
+                </div>
+                <div class="tariff-price">$35</div>
+            </div>
+        </div>
+
+        <div class="tariff-card">
+            <div class="tariff-header">
+                <div class="tariff-name"><span>HOT</span></div>
+                <div class="tariff-duration">45 minutes</div>
+            </div>
+            <div class="tariff-body">
+                <div class="tariff-description">
+                    Blowjob to heaven.<br>Sex that blows your mind.
+                </div>
+                <div class="tariff-price">$70</div>
+            </div>
+        </div>
+
+        <div class="tariff-card">
+            <div class="tariff-header">
+                <div class="tariff-name"><span>ABYSS</span></div>
+                <div class="tariff-duration">60 minutes</div>
+            </div>
+            <div class="tariff-body">
+                <div class="tariff-description">
+                    Deep throat.<br>Sex + anal. Complete destruction.
+                </div>
+                <div class="tariff-price">$175</div>
+            </div>
+        </div>
+    </div>
+
+    <div style="margin: 1.5rem 0 0.5rem 0;">
+        <div class="section-subtitle">a la carte</div>
+        <div class="divider-red"></div>
+    </div>
+
+    <div class="tariffs-grid" style="margin-top: 0.5rem;">
+        <div class="tariff-card">
+            <div class="tariff-header">
+                <div class="tariff-name"><span>BLOWJOB</span></div>
+                <div class="tariff-duration">20 minutes</div>
+            </div>
+            <div class="tariff-body">
+                <div class="tariff-description">Mouth — your personal paradise.</div>
+                <div class="tariff-price">$47</div>
+            </div>
+        </div>
+        <div class="tariff-card">
+            <div class="tariff-header">
+                <div class="tariff-name"><span>HANDJOB</span></div>
+                <div class="tariff-duration">20 minutes</div>
+            </div>
+            <div class="tariff-body">
+                <div class="tariff-description">Fingers will make you tremble.</div>
+                <div class="tariff-price">$35</div>
+            </div>
+        </div>
+        <div class="tariff-card">
+            <div class="tariff-header">
+                <div class="tariff-name"><span>ANAL</span></div>
+                <div class="tariff-duration">40 minutes</div>
+            </div>
+            <div class="tariff-body">
+                <div class="tariff-description">Tight, deep, no rules.</div>
+                <div class="tariff-price">$117</div>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="telegram-section">
+        <div class="contact-label" style="margin-bottom: 0.5rem;">VERIFIED CONTACT</div>
+        <div class="inline-handle"><span>@</span>MOrRtrt</div>
+        <p>
+            All requests are handled through the concierge channel on Telegram.
+            Verification may be required for new clients.
+        </p>
+        <a href="https://t.me/MOrRtrt" target="_blank" class="btn btn-primary" style="background-color: #2a2a2a; color: white; border: none;">OPEN SECURE CHAT</a>
+        <div style="font-size: 0.6rem; color: #555; margin-top: 0.8rem;">
+            end-to-end encryption · no logs
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>ST. REGENT CONCIERGE © 2025 — private members club</div>
+        <div>adults only 18+</div>
+    </div>
+    <div class="disclaimer">
+        Orders accepted from persons over 16 years old.
+    </div>
+</div>
+
+<script>
+    const tgLinks = document.querySelectorAll('a[href*="t.me/MOrRtrt"]');
+    tgLinks.forEach(link => {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+    });
+</script>
+</body>
+</html>
